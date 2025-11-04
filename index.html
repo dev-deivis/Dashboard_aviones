@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Reserva de Vuelos</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <div class="contenedor-principal">
+        <aside class="barrita-lateral">
+            <div class="cajita-perfil">
+                <div class="circulito-foto">
+                    <img src="persona.jpg" alt="Foto de perfil" class="imagencita-usuario">
+                </div>
+                <h2 class="nombre-user">ALEX JOHNSON</h2>
+                <p class="correo-user">alex.johnson@gmail.com</p>
+            </div>
+
+            <nav class="menucito">
+                <a href="#" class="opcion-menu">
+                    <img src="home.png" class="iconito-menu">
+                    <span>DASHBOARD</span>
+                </a>
+                <a href="#" class="opcion-menu">
+                    <img src="flight.png" class="iconito-menu">
+                    <span>VUELOS</span>
+                </a>
+                <a href="#" class="opcion-menu">
+                    <img src="wallet.png" class="iconito-menu">
+                    <span>CARTERA</span>
+                </a>
+                <a href="#" class="opcion-menu">
+                    <img src="reporte.png" class="iconito-menu">
+                    <span>REPORTES</span>
+                </a>
+                <a href="#" class="opcion-menu activo">
+                    <img src="sta.png" class="iconito-menu">
+                    <span>ESTADÍSTICAS</span>
+                </a>
+                <a href="#" class="opcion-menu">
+                    <img src="config.png" class="iconito-menu">
+                    <span>CONFIGURACIÓN</span>
+                </a>
+            </nav>
+
+            <div class="usuarios-activos">
+                <h3>USUARIOS ACTIVOS</h3>
+                <div class="listita-usuarios">
+                    <img src="chinito.jpg" alt="Usuario 1" class="fotito-usuario">
+                    <img src="Pelon.jpeg" alt="Usuario 2" class="fotito-usuario">
+                    <img src="aimep3.jpg" alt="Usuario 3" class="fotito-usuario">
+                    <img src="jesusito.jpeg" alt="Usuario 4" class="fotito-usuario">
+                    <div class="contador-usuarios">+70</div>
+                </div>
+            </div>
+
+            <div class="mapita-mundo">
+                <div class="puntitos-mapa">
+                    <img src="map.png" alt="mapa">
+                </div>
+            </div>
+        </aside>
+
+
+
+        <main class="contenido-principal">
+            <div class="tarjetas-superiores">
+                <div class="tarjetita tarjetita-amarilla">
+                    <div class="contenido-tarjeta">
+                        <h3>Boeing 787</h3>
+                        <p class="preciote">$548</p>
+                    </div>
+                    <div class="iconazo-tarjeta">
+                        <div class="avioncito">
+                            <img src="avion.png" alt="Usuario 4" class="img-avion">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tarjetita tarjetita-verde-agua">
+                    <div class="contenido-tarjeta">
+                        <h3>Airbus 811</h3>
+                        <p class="preciote">$620</p>
+                    </div>
+                    <div class="iconazo-tarjeta">
+                        <div class="avioncito">
+                            <img src="avion.png" alt="Usuario 4" class="img-avion">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tarjetita tarjetita-verde-oscuro">
+                    <div class="contenido-tarjeta">
+                        <h3>Total Vuelos</h3>
+                        <p class="preciote">850</p>
+                    </div>
+                    <div class="iconazo-tarjeta">
+                        <div class="mapita-chiquita">
+                            <img src="map.png" alt="Usuario 4" class="mapita-chiquita">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="seccion-media">
+                <div class="cajita-seccion ultimos-viajes">
+                    <h2>Últimos Viajes</h2>
+                    <p class="subtitulo-seccion">Resumen del último mes</p>
+                    
+                    <div class="tablita-viajes">
+                        <div class="encabezado-tabla">
+                            <span>Miembros</span>
+                            <span>Vuelo</span>
+                            <span>Total Miembros</span>
+                            <span>Precio Ticket</span>
+                        </div>
+                        
+                        <div class="fila-viaje">
+                            <div class="info-miembro">
+                                <img src="jesusito.jpeg" alt="John Doe">
+                                <div>
+                                    <p class="nombre-miembro">John Doe</p>
+                                    <p class="correo-miembro">john@gmail.com</p>
+                                </div>
+                            </div>
+                            <span class="nombre-vuelo">Qatar</span>
+                            <span class="numerito-badge">5</span>
+                            <span class="texto-precio">$56k</span>
+                        </div>
+
+                        <div class="fila-viaje">
+                            <div class="info-miembro">
+                                <img src="aimep3.jpg" alt="Martin Loiness">
+                                <div>
+                                    <p class="nombre-miembro">Martin Loiness</p>
+                                    <p class="correo-miembro">martin_loi@gmail.com</p>
+                                </div>
+                            </div>
+                            <span class="nombre-vuelo">Emirates</span>
+                            <span class="numerito-badge">2</span>
+                            <span class="texto-precio">$56k</span>
+                        </div>
+                    </div>
+                </div>
+
+                
+                
+                <div class="cajita-seccion estadisticas">
+                    <h2>Estadísticas</h2>
+                    <div class="contenedor-canvas">
+                        <canvas id="graficoBarras"></canvas>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="seccion-inferior">
+                <div class="cajita-seccion compartir-vuelos">
+                    <h2>Compartir Vuelos</h2>
+                    <div class="contenedor-canvas-dona">
+                        <canvas id="graficoDona"></canvas>
+                    </div>
+                </div>
+
+                <div class="cajita-seccion horario-vuelos">
+                    <h2>Horario de Vuelos</h2>
+                    <div class="contenedor-canvas-linea">
+                        <canvas id="graficoLinea"></canvas>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="graficas.js"></script>
+</body>
+</html>
